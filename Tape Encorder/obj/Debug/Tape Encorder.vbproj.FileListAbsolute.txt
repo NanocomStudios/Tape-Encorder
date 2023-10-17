@@ -1,0 +1,10 @@
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\bin\Debug\Tape Encorder.exe
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\bin\Debug\Tape Encorder.pdb
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\bin\Debug\Tape Encorder.xml
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\Tape_Encorder.Form1.resources
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\Tape_Encorder.Resources.resources
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\Tape Encorder.vbproj.GenerateResource.Cache
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\Tape Encorder.exe
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\Tape Encorder.xml
+C:\Users\Dulara Rupasinghe\Documents\Visual Studio 2008\Projects\Tape Encorder\Tape Encorder\obj\Debug\Tape Encorder.pdb
